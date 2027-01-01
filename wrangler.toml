@@ -1,0 +1,6 @@
+name = "gh-download"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+# Optional fallback mirrors, comma-separated prefixes:
+# [vars]
+# FALLBACK_PREFIXES = "https://mirror.example/"
